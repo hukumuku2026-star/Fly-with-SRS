@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969924725816",
+    "project_id": "fly-with-srs",
+    "storage_bucket": "fly-with-srs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969924725816:android:09908d05eb6818f97d6acd",
+        "android_client_info": {
+          "package_name": "com.flywithsrs.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATlnPK48E1fXlSEC-3nkYaOjCtj_2BGIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
